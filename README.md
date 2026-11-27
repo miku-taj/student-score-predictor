@@ -46,13 +46,21 @@ docker run -d -p 8008:8008 student-predictor
 
 project-root/
 │
+
 ├── dto/ # Data Transfer Objects (описание входных и выходных данных)
+
 ├── encoders/ # Сохранённые энкодеры (LabelEncoder, OneHotEncoder и т.д.)
+
 ├── model/ # Папка с функционалом для предсказаний и версиями обученных моделей (.pkl)
+
 ├── preprocessing/ # Скрипты предобработки данных
+
 ├── main.py # Основной входной файл FastAPI-приложения
+
 ├── pyproject.toml # Конфигурация Poetry
+
 ├── poetry.lock # Зависимости проекта
+
 └── Dockerfile # Docker-контейнер для развёртывания
 
 ## 🚀 Эндпоинты API
